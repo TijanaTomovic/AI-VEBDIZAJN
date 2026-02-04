@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primene AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-2">
+                    <a href="index.html">
+                        <img src="logo.png" alt="Logo" class="logo">
+                    </a>
+                </div>
+                <div class="col-8 text-center">
+                    <h1 class="main-title" data-key="main-title">AI SVET</h1>
+                </div>
+                <div class="col-2">
+                    <nav class="navbar navbar-light">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="navbar-collapse collapse" id="navbarNav">
+                            <ul class="navbar-nav ml-auto">
+                                <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav-home">Početna</a></li>
+                                <li class="nav-item"><a class="nav-link" href="primene.html" data-key="nav-uses">Primene AI</a></li>
+                                <li class="nav-item"><a class="nav-link" href="novosti.html" data-key="nav-news">Novosti</a></li>
+                                <li class="nav-item"><a class="nav-link" href="chat.html" data-key="nav-chat">Chat sa AI</a></li>
+                                <li class="nav-item"><a class="nav-link" href="kontakt.html" data-key="nav-contact">Kontakt</a></li>
+                                <li class="nav-item"><a class="nav-link" href="onama.html" data-key="nav-about">O nama</a></li>
+                                <li class="nav-item"><a class="nav-link login-btn" href="login.html" data-key="nav-login">Prijavite se</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+            <div class="language-buttons">
+                <button id="enBtn">EN</button>
+                <button id="srBtn">SR</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mt-5" id="primene-ai">
+        <h1 class="text-center" data-key="primene-title">Primene veštačke inteligencije</h1>
+        <br><br>
+        <p class="text-center" data-key="primene-description">Ovo su neki od najpoznatijih primera primene AI u različitim industrijama.</p>
+        <b></b>
+
+        <div class="row">
+            
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="medicina.jpg" class="card-img-top slika" alt="Medicina AI" data-key="medicina-img-alt">
+                    <div class="card-body">
+                        <h5 class="card-title" data-key="medicina-title">Medicina</h5>
+                        <p class="card-text" data-key="medicina-description">AI se koristi u medicini za dijagnostiku, analizu slika, personalizovane tretmane i mnoge druge oblasti.</p>
+                        <a href="medicina.html" class="btn btn-primary" data-key="medicina-details">Pogledajte detalje</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="poljoprivreda.jpg" class="card-img-top slika" alt="Poljoprivreda AI" data-key="poljoprivreda-img-alt">
+                    <div class="card-body">
+                        <h5 class="card-title" data-key="poljoprivreda-title">Poljoprivreda</h5>
+                        <p class="card-text" data-key="poljoprivreda-description">AI se koristi za optimizaciju proizvodnje, prepoznavanje bolesti biljaka i predviđanje vremenskih uslova.</p>
+                        <a href="poljoprivreda.html" class="btn btn-primary" data-key="poljoprivreda-details">Pogledajte detalje</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="transport.jpg" class="card-img-top slika" alt="Transport AI" data-key="transport-img-alt">
+                    <div class="card-body">
+                        <h5 class="card-title" data-key="transport-title">Transport</h5>
+                        <p class="card-text" data-key="transport-description">AI pomaže u optimizaciji ruta, autonomnim vozilima i analizi saobraćajnih podataka, pogledajte link.</p>
+                        <a href="transport.html" class="btn btn-primary" data-key="transport-details">Pogledajte detalje</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-key="footer-text">&copy; AI Svet, Sva prava zadržana, 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

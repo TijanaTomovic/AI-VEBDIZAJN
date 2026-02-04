@@ -1,0 +1,828 @@
+
+body {
+    
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+
+.navbar-nav .nav-link {
+    color: rgb(5, 5, 83) !important;
+    font-weight: bold;
+}
+
+
+.main-title {
+    font-size: 3rem;
+    color: rgb(5, 5, 65);
+    margin-top: 150px;
+}
+
+.main-description {
+    font-size: 1.5rem;
+    color: white;
+}
+
+
+header {
+    background-color: rgb(255, 255, 255);
+    padding: 10px 0;
+    justify-content: space-between;
+   
+}
+
+
+.container {
+    padding-top: 100px;
+}
+
+
+@media (max-width: 768px) {
+    .navbar-nav .nav-link {
+        font-size: 14px;
+    }
+}
+
+.navbar-nav .nav-link.login-btn {
+    font-weight: bold;  
+    color: white !important;       
+    background-color: #080242; 
+    padding: 8px 20px;
+    border-radius: 5px; 
+    transition: background-color 0.3s ease;
+}
+
+.navbar-nav .nav-link.login-btn:hover {
+    background-color: #307fd3; 
+    text-decoration: none; 
+}
+
+
+
+header, footer {
+    background-color: #ffffff; 
+    z-index: 10; 
+}
+
+
+.dobrodoslica-sekcija {
+    background-image: url('pozadina1.jpg'); 
+    background-size: cover; 
+    background-position: center center; 
+    height: 110vh; 
+    color: white; 
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+}
+
+.dobrodoslica-tekst {
+    padding-left: 30px;
+    max-width: 600px;
+}
+
+.dobrodoslica-tekst h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.dobrodoslica-tekst p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+
+
+@keyframes slide-in {
+    from {
+        transform: translateX(-100%); 
+        opacity: 0; 
+    }
+    to {
+        transform: translateX(0); 
+        opacity: 1; 
+    }
+}
+
+.slide-in {
+    display: block;
+    animation: slide-in 1.5s ease-out; 
+    animation-fill-mode: forwards; 
+}
+
+
+.slika {
+    height: 300px; 
+    object-fit: cover; 
+    width: 100%; 
+}
+
+
+.form-control {
+    border: 3px solid #003366; 
+}
+
+.form-control:focus {
+    border-color: #002244; 
+    box-shadow: 0 0 5px rgba(0, 34, 68, 0.5); 
+}
+
+.form-group {
+    margin-bottom: 30px; 
+}
+
+
+.contact-text {
+    margin-top: 20px; 
+    font-size: 1.2rem;
+    color: #003366;
+}
+
+
+.additional-info {
+    margin-top: 30px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+
+.main-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    animation: fadeIn 2s ease-in-out;
+    margin-top: 30px;
+}
+
+
+.main-description p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #555;
+    margin-top: 15px;
+    animation: slideIn 1.5s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+#chatContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.chat-window {
+    height: 300px;
+    overflow-y: scroll;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    background-color: #fff;
+}
+
+.user-message {
+    background-color: #f1f1f1;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.ai-message {
+    background-color: #d1e7dd;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: none;
+}
+
+button {
+    width: 100%;
+}
+
+
+.artikal-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.artikal {
+    width: 80%;
+    margin-bottom: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    border-bottom: 2px solid #ccc; 
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.artikal img {
+    width: 100%;
+    height: 300px; 
+    object-fit: cover; 
+    transition: transform 0.3s ease;
+}
+
+.artikal:hover img {
+    transform: scale(1.1);
+}
+
+.artikal-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center; 
+}
+
+.artikal-title a {
+    text-decoration: none;
+    color: #000;
+    font-family: Arial, sans-serif; 
+}
+
+.artikal-title a:hover {
+    color: #007bff;
+}
+
+.artikal-description {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+
+
+
+
+
+.error-message {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: 5px;
+}
+
+.form-group input:invalid, .form-group textarea:invalid {
+    border-color: red;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: blue;
+}
+
+.help-text {
+    font-size: 0.875rem;
+    color: gray;
+}
+
+.language-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto; 
+}
+
+.language-buttons button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+.language-buttons button:hover {
+    background-color: #eaeaea;
+}
+
+
+
+.footer {
+    background-color: #ffffff;
+    color: #003366;
+    border-top: 2px solid #003366;
+
+    height: 50px;           
+    line-height: 50px;      
+    padding: 0 20px;
+    font-size: 14px;
+    position: relative;    
+    overflow: hidden;   
+     margin-top: auto;
+    flex-shrink: 0;   
+}
+
+.footer-social {
+    float: right;
+    line-height: 50px;     
+}
+
+.footer-social span {
+    margin-right: 5px;
+}
+
+.footer-social .social-icon {
+    color: #003366;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.footer-social .social-icon:hover {
+    color: #0056b3;
+}
+
+.footer-bottom {
+    text-align: center;
+    line-height: 50px; 
+    font-weight: 500;     
+}
+
+
+.footer .container {
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* chat str */
+
+
+#chatContainer {
+    width: 50vw;              
+    min-height: 70vh;         
+    margin: 80px auto 120px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+}
+
+
+.chat-window {
+    flex: 1;                 
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 18px;
+    overflow-y: auto;
+    background-color: #f9f9f9;
+    margin-bottom: 15px;
+}
+
+
+.chat-message {
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    max-width: 75%;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.user-message {
+    background-color: #007bff;
+    color: white;
+    margin-left: auto;
+    text-align: right;
+}
+
+
+.ai-message {
+    background-color: #e9ecef;
+    color: #333;
+    margin-right: auto;
+}
+
+
+#userInput {
+    resize: none;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    padding: 14px;
+    font-size: 16px;
+    min-height: 90px;        
+    margin-bottom: 10px;
+}
+
+#userInput:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.35);
+}
+
+
+#sendMessage {
+    width: 100%;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+
+.chat-window::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-window::-webkit-scrollbar-thumb {
+    background-color: #bbb;
+    border-radius: 10px;
+}
+
+
+@media (max-width: 992px) {
+    #chatContainer {
+        width: 90vw;          
+        min-height: 75vh;
+    }
+}
+
+
+/* kontakt str*/
+.contact-page .container {
+    max-width: 700px;
+    margin: 90px auto 120px auto;
+    background-color: #ffffff;
+    padding: 35px 40px;
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+}
+
+
+.contact-page h1 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+
+.contact-page .form-group label {
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+
+.contact-page .form-control {
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+}
+
+.contact-page .form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+
+.contact-page textarea.form-control {
+    resize: none;
+}
+
+.contact-page .help-text {
+    font-size: 13px;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+
+.contact-page .error-message {
+    font-size: 13px;
+    color: #dc3545;
+    margin-top: 5px;
+}
+
+
+.contact-page button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+
+.contact-page button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+
+@media (max-width: 768px) {
+    .contact-page .container {
+        margin: 60px 15px 100px 15px;
+        padding: 25px;
+    }
+}
+
+
+
+/* samo za login stranicu */
+.login-page {
+    min-height: 100vh;     
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    padding-bottom: 220px; 
+}
+
+
+.login-page .main-title {
+    margin-top: 60px;       
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+
+
+
+.login-page form {
+    
+    width: 50vw;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 2px solid #ddd;     
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+
+.login-page .form-control {
+    height: 55px;
+    font-size: 18px;
+}
+
+
+.login-page .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+}
+
+
+@media (max-width: 768px) {
+    .login-page form {
+        width: 90vw;
+    }
+}
+
+
+.login-page {
+   
+    padding-bottom: 220px; 
+}
+
+
+
+
+/*onama*/
+
+.o-nama-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+   
+    color: #001f4d; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.o-nama-page .main-title {
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-size: 2.8rem;
+    font-weight: bold;
+    text-align: center;
+    font-style: italic; 
+}
+
+.o-nama-page .main-description {
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.o-nama-page .main-description p {
+    margin-bottom: 20px;
+    font-weight: bold; 
+    font-style: italic;
+}
+
+
+/*porposlata*/
+
+.success-page {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #d0e7ff;
+    color: #001f4d; 
+    padding: 40px 20px;
+}
+
+.success-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.success-text {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.success-btn {
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: #001f4d;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+.success-btn:hover {
+    background-color: #003366;
+    text-decoration: none;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer.footer {
+    margin-top: auto;
+}
+
+
+/*registr*/
+
+.spacer {
+    height: 200px; 
+}
+
+.register-page form {
+    display: inline-block;
+    text-align: left;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    background-color: #f8f9fa; 
+    max-width: 400px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.register-page h1 {
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #003366; 
+}
+
+
+
+/* uspesna prijava */
+
+.spacer {
+    height: 150px;
+}
+
+
+.success-box {
+    background-color: #e6f0ff; 
+    padding: 50px 30px;
+    margin: 40px auto 20px auto; 
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+
+.success-box h1 {
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+
+.success-box p {
+    font-style: italic;
+    color: #003366;
+    margin-bottom: 25px;
+}
+
+
+.success-box .btn {
+    background-color: #003366;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.success-box .btn:hover {
+    background-color: #0055a5;
+    color: #fff;
+}
+
+
+
+/*usp regist*/
+
+.spacer {
+    height: 150px;
+}
+
+.success-box {
+    background-color: #e6f0ff; 
+    padding: 50px 30px;
+    margin: 40px auto 20px auto; 
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.success-box h1 {
+    font-weight: bold;
+    color: #003366; 
+    margin-bottom: 20px;
+}
+
+.success-box p {
+    font-style: italic;
+    color: #003366;
+    margin-bottom: 25px;
+}
+
+
+.success-box .btn {
+    background-color: #003366;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.success-box .btn:hover {
+    background-color: #0055a5;
+    color: #fff;
+}

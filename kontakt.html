@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-2">
+                    <a href="index.html">
+                        <img src="logo.png" alt="Logo" class="logo">
+                    </a>
+                </div>
+                <div class="col-8 text-center">
+                    <h1 class="main-title" data-key="main-title">AI SVET</h1>
+                </div>
+                <div class="col-2">
+                    <nav class="navbar navbar-light">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="navbar-collapse collapse" id="navbarNav">
+                            <ul class="navbar-nav ml-auto">
+                                <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav-home">Početna</a></li>
+                                <li class="nav-item"><a class="nav-link" href="primene.html" data-key="nav-uses">Primene AI</a></li>
+                                <li class="nav-item"><a class="nav-link" href="novosti.html" data-key="nav-news">Novosti</a></li>
+                                <li class="nav-item"><a class="nav-link" href="chat.html" data-key="nav-chat">Chat sa AI</a></li>
+                                <li class="nav-item"><a class="nav-link" href="kontakt.html" data-key="nav-contact">Kontakt</a></li>
+                                <li class="nav-item"><a class="nav-link" href="onama.html" data-key="nav-about">O nama</a></li>
+                                <li class="nav-item"><a class="nav-link login-btn" href="login.html" data-key="nav-login">Prijavite se</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+            <div class="language-buttons">
+                <button id="enBtn">EN</button>
+                <button id="srBtn">SR</button>
+            </div>
+            
+        </div>
+    </header>
+    <div class="contact-page">
+    <div class="container">
+        <h1 data-key="contact-title">Kontaktirajte nas</h1>
+        <br>
+        <br>
+        <br>
+        <form id="kontaktForma">
+            <div class="form-group">
+                <label for="ime" data-key="contact-name">Ime i Prezime</label>
+                <input type="text" id="ime" class="form-control" placeholder="Unesite ime i prezime" required>
+                <div id="imeHelp" class="help-text" data-key="contact-name-help">Morate uneti ime i prezime.</div>
+                <div id="imeError" class="error-message" style="display:none;" data-key="contact-name-error">Ime i prezime nisu ispravno uneti.</div>
+            </div>
+    
+            <div class="form-group">
+                <label for="email" data-key="contact-email">Email</label>
+                <input type="email" id="email" class="form-control" placeholder="Unesite email adresu" required>
+                <div id="emailHelp" class="help-text" data-key="contact-email-help">Morate uneti validnu email adresu.</div>
+                <div id="emailError" class="error-message" style="display:none;" data-key="contact-email-error">Email nije ispravno unet.</div>
+            </div>
+    
+            <div class="form-group">
+                <label for="poruka" data-key="contact-message">Poruka</label>
+                <textarea id="poruka" class="form-control" rows="4" placeholder="Unesite poruku" required></textarea>
+                <div id="porukaHelp" class="help-text" data-key="contact-message-help">Morate uneti poruku.</div>
+                <div id="porukaError" class="error-message" style="display:none;" data-key="contact-message-error">Poruka nije ispravno uneta.</div>
+            </div>
+    
+            <br>
+    
+            <button type="submit" class="btn btn-primary" formaction="porukaposlata.html"  data-key="contact-submit">Pošaljite</button>
+        </form>
+    </div>
+    </div>
+
+
+
+    
+  <footer class="footer">
+    <div class="container">
+
+        
+
+        
+        <div class="footer-bottom">
+            <p data-key="footer-text"> AI Svet, Sva prava zadržana, 2026</p>
+        </div>
+
+    </div>
+</footer>
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>

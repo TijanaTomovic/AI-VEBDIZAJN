@@ -1,0 +1,54 @@
+[
+    {
+      "id": 1,
+      "name": "Marko Marković",
+      "email": "marko@example.com",
+      "passwordHash": "5f4dcc3b5aa765d61d8327deb882cf99"  
+    },
+    {
+      "id": 2,
+      "name": "Jelena Jovanović",
+      "email": "jelena@example.com",
+      "passwordHash": "25d55ad283aa400af464c76d713c07ad"  
+    },
+    {
+        "id": 3,
+        "name": "Tijana",
+        "email": "tijana@example.com",
+        "passwordHash": "6c1b2a330c9b2f4b3e62cc8f60edb08c6fdb8be1bce6bdf1c634f10ec309b178"  
+      },
+      {
+        "id": 4,
+        "name": "Anastasija",
+        "email":"anastasija@gmail.com",
+        "passwordHash": "b650fa3f6f382e4e2046d49ff5da95e67ed94f825450b03dce0662d770da1973"  
+      }, 
+      {
+        "id":5,
+        "name": "Tijana Tomovicc",
+        "email":"tijanatomovicc@gmail.com",
+        "passwordHash": "f80fe72968c92768cfc1ff75c2f7cd351f3c1924c3e7bba4ee2c33b11e1b50f0"
+      },
+      {
+        "id":6,
+        "name": "Nora Tomovic",
+        "email":"noratomovic@gmail.com",
+        "passwordHash": "d85bd0180062f2c0355f9f46ff039e56ba9ea01507b6a6496f2d17a51bbae5c0"
+      },
+      {
+        "id":7,
+        "name": "Aldina Avdic",
+        "email":"aldina@gmail.com",
+        
+        "passwordHash": "5e4b4dddee8aa6ab34d9ca7ccaae2b778cbb8fd2c3f1b2c02d991d927f43fbee"
+      }
+,
+      
+      {
+        "id":8,
+        "name": "Tamara Roglic",
+        "email":"tamara@gmail.com",
+        
+        "passwordHash": "2a023fe27392b16eb369fad027fac9716e9ecbd060322bd01e35fd16efcfc3c3"
+      }
+]

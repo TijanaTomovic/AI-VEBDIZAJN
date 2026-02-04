@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="ai-transport-naslov">Transport - Primene AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-2">
+                    <a href="index.html">
+                        <img src="logo.png" alt="Logo" class="logo" data-key="site-logo">
+                    </a>
+                </div>
+                <div class="col-8 text-center">
+                    <h1 class="main-title" data-key="main-title">AI SVET</h1>
+                </div>
+                <div class="col-2">
+                    <nav class="navbar navbar-light">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-key="nav-toggle">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="navbar-collapse collapse" id="navbarNav">
+                            <ul class="navbar-nav ml-auto">
+                                <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav-home">Početna</a></li>
+                                <li class="nav-item"><a class="nav-link" href="primene.html" data-key="nav-uses">Primene AI</a></li>
+                                <li class="nav-item"><a class="nav-link" href="novosti.html" data-key="nav-news">Novosti</a></li>
+                                <li class="nav-item"><a class="nav-link" href="chat.html" data-key="nav-chat">Chat sa AI</a></li>
+                                <li class="nav-item"><a class="nav-link" href="kontakt.html" data-key="nav-contact">Kontakt</a></li>
+                                <li class="nav-item"><a class="nav-link" href="onama.html" data-key="nav-about">O nama</a></li>
+                                <li class="nav-item"><a class="nav-link login-btn" href="login.html" data-key="nav-login">Prijavite se</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+            <div class="language-buttons">
+                <button id="enBtn" data-key="lang-en">EN</button>
+                <button id="srBtn" data-key="lang-sr">SR</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mt-5">
+        <h1 class="text-center" data-key="transport-naslov">Transport i veštačka inteligencija</h1>
+        <br><br>
+        <p data-key="transport-opis">
+            AI se koristi u transportnoj industriji za optimizaciju saobraćaja, automatsko upravljanje vozilima, analizu podataka o putovanjima i predviđanje saobraćajnih nesreća.
+        </p>
+
+        <br>
+        <h3 data-key="transport-primene-naslov">Primene AI u transportu</h3>
+        <br>
+        <ul>
+            <li data-key="transport-autonomna-vozila"><strong>Autonomna vozila</strong> - AI omogućava vozilima da se kreću bez ljudskog upravljanja, koristeći senzore i algoritme za detekciju prepreka i donošenje odluka.</li>
+            <br>
+            <li data-key="transport-optimizacija-saobracaja"><strong>Optimizacija saobraćaja</strong> - AI analizira saobraćajne podatke i optimizuje signalizaciju i rute kako bi smanjio gužve i čekanja na semaforima.</li>
+            <br>
+            <li data-key="transport-predvidjanje-nesreca"><strong>Predviđanje nesreća</strong> - AI koristi podatke o saobraćaju i vremenskim uslovima kako bi predvideo potencijalne nesreće i upozorio vozače.</li>
+        </ul>
+
+        <br>
+        <h4 data-key="transport-linkovi-naslov">Linkovi sa dodatnim informacijama</h4>
+        <br>
+        <ul>
+            <li><a href="https://www.forbes.com/sites/forbestechcouncil/2021/06/09/how-ai-is-driving-innovation-in-the-transportation-industry/" target="_blank" data-key="transport-link1">Forbes članak</a></li>
+            <li><a href="https://www.techradar.com/news/how-ai-is-shaping-the-future-of-transportation" target="_blank" data-key="transport-link2">TechRadar članak</a></li>
+            <li><a href="https://www.automotiveworld.com/articles/how-ai-is-reshaping-the-automotive-transportation-sector/" target="_blank" data-key="transport-link3">Automotive World članak</a></li>
+        </ul>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-key="footer-text">AI Svet, Sva prava zadržana, 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+    <!-- Prevodna skripta -->
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const elements = document.querySelectorAll('[data-key]');
+        const translations = {
+            'ai-transport-naslov': { en: 'Transport - AI Uses', sr: 'Transport - Primene AI' },
+            'site-logo': { en: 'Logo', sr: 'Logo' },
+            'main-title': { en: 'AI WORLD', sr: 'AI SVET' },
+            'nav-home': { en: 'Home', sr: 'Početna' },
+            'nav-uses': { en: 'AI Uses', sr: 'Primene AI' },
+            'nav-news': { en: 'News', sr: 'Novosti' },
+            'nav-chat': { en: 'AI Chat', sr: 'Chat sa AI' },
+            'nav-contact': { en: 'Contact', sr: 'Kontakt' },
+            'nav-about': { en: 'About Us', sr: 'O nama' },
+            'nav-login': { en: 'Login', sr: 'Prijavite se' },
+            'nav-toggle': { en: 'Toggle navigation', sr: 'Prikaži meni' },
+            'lang-en': { en: 'EN', sr: 'EN' },
+            'lang-sr': { en: 'SR', sr: 'SR' },
+            'transport-naslov': { en: 'Transport and Artificial Intelligence', sr: 'Transport i veštačka inteligencija' },
+            'transport-opis': { en: 'AI is used in the transport industry to optimize traffic, automate vehicle control, analyze travel data, and predict accidents.', sr: 'AI se koristi u transportnoj industriji za optimizaciju saobraćaja, automatsko upravljanje vozilima, analizu podataka o putovanjima i predviđanje saobraćajnih nesreća.' },
+            'transport-primene-naslov': { en: 'AI Applications in Transport', sr: 'Primene AI u transportu' },
+            'transport-autonomna-vozila': { en: 'Autonomous Vehicles - AI enables vehicles to move without human control, using sensors and decision-making algorithms.', sr: 'Autonomna vozila - AI omogućava vozilima da se kreću bez ljudskog upravljanja, koristeći senzore i algoritme za detekciju prepreka i donošenje odluka.' },
+            'transport-optimizacija-saobracaja': { en: 'Traffic Optimization - AI analyzes traffic data and optimizes signals and routes to reduce congestion and waiting times.', sr: 'Optimizacija saobraćaja - AI analizira saobraćajne podatke i optimizuje signalizaciju i rute kako bi smanjio gužve i čekanja na semaforima.' },
+            'transport-predvidjanje-nesreca': { en: 'Accident Prediction - AI uses traffic and weather data to predict potential accidents and alert drivers.', sr: 'Predviđanje nesreća - AI koristi podatke o saobraćaju i vremenskim uslovima kako bi predvideo potencijalne nesreće i upozorio vozače.' },
+            'transport-linkovi-naslov': { en: 'Additional Information Links', sr: 'Linkovi sa dodatnim informacijama' },
+            'transport-link1': { en: 'Forbes article', sr: 'Forbes članak' },
+            'transport-link2': { en: 'TechRadar article', sr: 'TechRadar članak' },
+            'transport-link3': { en: 'Automotive World article', sr: 'Automotive World članak' },
+            'footer-text': { en: 'AI World, All rights reserved, 2026', sr: 'AI Svet, Sva prava zadržana, 2026' }
+        };
+
+        function translatePage(lang) {
+            elements.forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (translations[key]) {
+                    if (el.tagName === 'INPUT' || el.tagName === 'BUTTON') {
+                        el.value = translations[key][lang];
+                    } else if (el.tagName === 'TITLE') {
+                        document.title = translations[key][lang];
+                    } else {
+                        el.innerText = translations[key][lang];
+                    }
+                }
+            });
+        }
+
+        document.getElementById('enBtn').addEventListener('click', () => translatePage('en'));
+        document.getElementById('srBtn').addEventListener('click', () => translatePage('sr'));
+    });
+    </script>
+</body>
+</html>
